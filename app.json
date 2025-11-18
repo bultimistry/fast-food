@@ -29,8 +29,6 @@
     },
     "plugins": [
       "expo-router",
-
-      
       [
         "expo-splash-screen",
         {
@@ -51,6 +49,7 @@
           "organization": "myproject-au"
         }
       ]
+     
     ],
     "experiments": {
       "typedRoutes": true,

@@ -55,7 +55,7 @@ client
           }
     }
 
-    const signIn = async ({ email, password} : SignInParams) => {
+   export const signIn = async ({ email, password} : SignInParams) => {
         try{
 
         
